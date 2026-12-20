@@ -1,0 +1,8 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/NovikTemik/MODX-TV_Launcher/releases/download/v1.2.0/modx-home-1.2.0.apk",
+  "sha256": "optional-checksum",
+  "mandatory": false,
+  "notes": "Новый дизайн и фотографии главного экрана"
+}
