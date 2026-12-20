@@ -4,5 +4,5 @@
   "apkUrl": "https://github.com/NovikTemik/MODX-TV_Launcher/releases/tag/v.1.2.0",
   "sha256": "optional-checksum",
   "mandatory": false,
-  "notes": "Новый дизайн и фотографии главного экрана"
+  "notes": "Улучшена стабильность"
 }
