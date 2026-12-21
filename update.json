@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "apkUrl": "https://github.com/NovikTemik/MODX-TV_Launcher/releases/download/v.1.2.0/modx-home-1.2.0.apk",
-  "sha256": "320c3518d8ed234e65a6e55af7481e53369b23e6a8b6a2015875c642faa66223",
+  "versionCode": 4,
+  "versionName": "1.2.1",
+  "apkUrl": "https://github.com/NovikTemik/MODX-TV_Launcher/releases/download/v.1.2.1/modx-home-1.2.1.apk",
+  "sha256": "f7ba396b659ae55ab538273cd7ee85cad7e09ecebf185aab71ef647035cd2a8a",
   "mandatory": false,
-  "notes": "Улучшена стабильность приложения"
+  "notes": "Исправлены баги"
 }
