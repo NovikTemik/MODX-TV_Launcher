@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.2.4",
-  "apkUrl": "https://github.com/NovikTemik/MODX-TV_Launcher/releases/download/v.1.2.4/modx-home-1.2.4.apk",
-  "sha256": "e86f9961cae70c262b62ee2a64f61088d426c42ce9fe985f87eb599464cc6491",
+  "versionCode": 1,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/NovikTemik/MODX-TV_Launcher/releases/download/v1.0.1/modx-home-1.0.1.apk",
+  "sha256": "6e9424d1f9fa65cc319186a600f121cbda449dc6c9ed622657dd88b5f5252e4e",
   "mandatory": false,
-  "notes": "Встречайте обновление MODX Home 1.2.4\nДоработан интерфейс главного экрана\nПереработан общий интерфейс приложения\nАдаптивные часы меняют цвет взависиммости от обоев [Черные / Белые]\nИсправлены мелкие баги\nУлучшена производительность"
+  "notes": "v1.0.1 release"
 }
