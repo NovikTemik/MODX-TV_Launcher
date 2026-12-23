@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
+  "versionCode": 3,
+  "versionName": "1.1.1",
   "apkUrl": "https://github.com/NovikTemik/MODX-TV_Launcher/releases/download/v.1.1.0/MODX-TV-Launcher-1.1.0.apk",
   "sha256": "bf275d5e0c4f4cc49d24494c7d017590c41d4b2b183ac659eef4278fd649b494",
   "mandatory": false,
